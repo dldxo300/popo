@@ -2,34 +2,34 @@
 
 ## Phase 1: 기본 구조 & 공통 설정
 - [x] 프로젝트 셋업
-- [ ] API 클라이언트 구현 (`app/api/tour/route.ts`)
-- [ ] 기본 타입 정의 (`lib/types/tour.ts`, `lib/types/festival.ts`)
+- [x] API 클라이언트 구현 (`app/api/tour/route.ts`)
+- [x] 기본 타입 정의 (`lib/types/tour.ts`, `lib/types/festival.ts`)
 - [x] 레이아웃 구조 업데이트 (`app/layout.tsx`)
-- [ ] 공통 컴포넌트 (로딩, 에러 처리)
+- [x] 공통 컴포넌트 (로딩, 에러 처리)
 
 ## Phase 2: 홈페이지 (`/`) - 관광지 목록
 ### 2.1 페이지 기본 구조
-- [ ] `app/page.tsx` 생성 (빈 레이아웃)
-- [ ] 기본 UI 구조 확인 (헤더, 메인 영역, 푸터)
+- [x] `app/page.tsx` 생성 (빈 레이아웃)
+- [x] 기본 UI 구조 확인 (헤더, 메인 영역, 푸터)
 
 ### 2.2 관광지 목록 기능 (MVP 2.1)
-- [ ] `components/tour-card.tsx` (관광지 카드 - 기본 정보만)
-- [ ] `components/tour-list.tsx` (목록 표시 - 하드코딩 데이터로 테스트)
-- [ ] API 연동하여 실제 데이터 표시
-- [ ] 페이지 확인 및 스타일링 조정
+- [x] `components/tour-card.tsx` (관광지 카드 - 기본 정보만)
+- [x] `components/tour-list.tsx` (목록 표시 - 하드코딩 데이터로 테스트)
+- [x] API 연동하여 실제 데이터 표시
+- [x] 페이지 확인 및 스타일링 조정
 
 ### 2.3 필터 기능 추가
-- [ ] `components/tour-filters.tsx` (지역/타입 필터 UI)
-- [ ] 필터 동작 연결 (상태 관리)
-- [ ] 필터링된 결과 표시
-- [ ] 페이지 확인 및 UX 개선
+- [x] `components/tour-filters.tsx` (지역/타입 필터 UI)
+- [x] 필터 동작 연결 (상태 관리)
+- [x] 필터링된 결과 표시
+- [x] 페이지 확인 및 UX 개선
 
 ### 2.4 검색 기능 추가 (MVP 2.3)
-- [ ] `components/tour-search.tsx` (검색창 UI)
-- [ ] 검색 API 연동 (`searchKeyword2`)
-- [ ] 검색 결과 표시
-- [ ] 검색 + 필터 조합 동작
-- [ ] 페이지 확인 및 UX 개선
+- [x] `components/tour-search.tsx` (검색창 UI)
+- [x] 검색 API 연동 (`searchKeyword2`)
+- [x] 검색 결과 표시
+- [x] 검색 + 필터 조합 동작
+- [x] 페이지 확인 및 UX 개선
 
 ### 2.5 지도 연동 (MVP 2.2) - **내일 진행**
 - [ ] `components/naver-map.tsx` (기본 지도 표시)

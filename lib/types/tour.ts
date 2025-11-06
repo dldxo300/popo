@@ -116,6 +116,7 @@ export interface TourItem {
   mapy: string;            // 위도 (KATEC 좌표계)
   firstimage?: string;     // 대표이미지1
   firstimage2?: string;    // 대표이미지2
+  overview?: string;       // 개요 (간단 설명)
   tel?: string;            // 전화번호
   cat1?: string;           // 대분류
   cat2?: string;           // 중분류
